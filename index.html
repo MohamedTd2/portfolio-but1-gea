@@ -220,6 +220,40 @@ summary:hover {
 /* COLLE ICI LE NOUVEAU CODE DES BOUTONS */
 
 </style>
+  
+/* Mise en valeur des compétences */
+
+#analyser .card,
+#decider .card,
+#piloter .card {
+  border-color: #484848;
+  background: linear-gradient(145deg, #242424, #171717);
+  transition: transform 0.3s ease, box-shadow 0.3s ease,
+              border-color 0.3s ease;
+}
+
+#analyser .card:hover,
+#decider .card:hover,
+#piloter .card:hover {
+  transform: translateY(-6px);
+  border-color: #999999;
+  box-shadow: 0 16px 40px rgba(255, 255, 255, 0.07);
+}
+
+#analyser .tag,
+#decider .tag,
+#piloter .tag {
+  background: #333333;
+  color: #eeeeee;
+  border: 1px solid #505050;
+}
+
+#analyser h3,
+#decider h3,
+#piloter h3 {
+  margin-bottom: 12px;
+}
+
   </style>
 </head>
 <body>
