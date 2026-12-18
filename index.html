@@ -126,6 +126,95 @@ nav a:hover::after {
       .grid, .two-col { grid-template-columns: 1fr; }
       .hero-card { border-radius: 19px; }
     }
+ 
+/* Amélioration générale du design */
+
+::selection {
+  background: #777;
+  color: #fff;
+}
+
+h1, h2, h3 {
+  color: #f5f5f5;
+}
+
+a {
+  transition: color 0.25s ease;
+}
+
+.card {
+  position: relative;
+  overflow: hidden;
+}
+
+.card:focus-within {
+  border-color: #888;
+}
+
+/* Encadrés harmonisés avec le thème sombre */
+
+.callout {
+  background: #242424;
+  color: #eeeeee;
+  border: 1px solid #484848;
+}
+
+.callout p {
+  color: #eeeeee;
+}
+
+.callout a {
+  display: inline-block;
+  margin-top: 5px;
+  font-weight: 700;
+}
+
+/* Zone vidéo */
+
+.video-box {
+  background: #202020;
+  border: 1px dashed #666;
+  color: #eeeeee;
+}
+
+.video-box strong {
+  color: #fff;
+}
+
+/* Listes et détails */
+
+details {
+  border-color: #444;
+}
+
+summary {
+  transition: color 0.25s ease;
+}
+
+summary:hover {
+  color: #fff;
+}
+
+/* Adaptation mobile */
+
+@media (max-width: 760px) {
+  .nav {
+    gap: 12px;
+  }
+
+  nav a {
+    padding: 5px 0;
+  }
+
+  .hero-card {
+    padding: 25px 20px;
+  }
+
+  .card {
+    padding: 19px;
+  }
+}
+
   </style>
 </head>
 <body>
