@@ -46,7 +46,29 @@
     .brand { font-weight: 800; letter-spacing: -.03em; color: var(--ink); text-decoration: none; white-space: nowrap; }
     nav { display: flex; flex-wrap: wrap; gap: 8px 17px; justify-content: flex-end; }
     nav a { font-size: .9rem; font-weight: 650; text-decoration: none; color: var(--muted); }
-    nav a:hover { color: var(--accent); }
+    nav a {
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #ffffff;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0;
+  height: 2px;
+  background: #ffffff;
+  transition: width 0.3s ease;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
     main { width: min(1120px, calc(100% - 36px)); margin: auto; }
     section { padding: 66px 0; scroll-margin-top: 78px; }
     .hero { padding: 78px 0 58px; }
